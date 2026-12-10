@@ -1,0 +1,27 @@
+MON PLAN FORME - VERSION AUTONOME (sans Claude, sans frais)
+
+CONTENU : index.html, manifest.webmanifest, sw.js et 4 icônes. Garde-les tous dans le même dossier.
+
+POUR L'INSTALLER SUR L'IPHONE (gratuit)
+Il faut d'abord mettre ces fichiers sur un hébergement gratuit, une seule fois :
+  Option A - Netlify Drop (la plus simple, depuis un ordinateur) :
+    1. Va sur app.netlify.com/drop et crée un compte gratuit.
+    2. Glisse le dossier décompressé sur la page. Tu reçois une adresse en https.
+  Option B - GitHub Pages : crée un dépôt public, téléverse les fichiers, active Pages dans Settings.
+Ensuite, sur l'iPhone :
+    1. Ouvre l'adresse dans SAFARI (pas dans un autre navigateur).
+    2. Touche Partager, puis « Sur l'écran d'accueil ».
+    3. Ouvre l'app une première fois avec du réseau : elle se garde ensuite en mémoire et fonctionne hors connexion.
+
+TES DONNÉES
+- Elles restent sur cet iPhone seulement (aucun compte, aucun serveur).
+- Il n'y a pas de synchronisation entre appareils.
+- Exporte une sauvegarde de temps en temps : Menu ☰ > Sauvegarde et restauration > Télécharger.
+- Pour reprendre tes données de la version Claude : exporte une sauvegarde là-bas, puis importe le fichier ici.
+
+MISES À JOUR
+Si la page change, remplace les fichiers sur l'hébergement et change VERSION dans sw.js (par ex. "v2").
+
+LIMITES
+- Pas de rappels quand l'app est fermée : utilise le bouton « Ajouter les séances à mon calendrier ».
+- Le compagnon ne discute plus (il fonctionne avec Claude) ; il t'encourage quand tu le touches.
